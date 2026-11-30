@@ -1,0 +1,16 @@
+﻿id;data;paciente;evento;nivel;clima;mensagem
+1;04/11/2026;Maria Aparecida Souza;CALOR;CUIDADO;máxima 32,4 °C;Beba mais água hoje. Evite o sol das 10 às 16.
+2;04/11/2026;Maria Aparecida Souza;CALOR;CUIDADO;máxima 32,4 °C;Levante devagar. Beba água.
+3;04/11/2026;José Carlos Oliveira;CALOR;CUIDADO;máxima 32,4 °C;Levante devagar. Beba água.
+4;04/11/2026;Antônia Ferreira Lima;CALOR;CUIDADO;máxima 32,4 °C;Beba mais água hoje. Evite o sol das 10 às 16.
+6;04/11/2026;Lourdes Pereira Costa;CALOR;CUIDADO;máxima 32,4 °C;Levante devagar. Beba água.
+7;04/11/2026;Sebastião Rodrigues;CALOR;CUIDADO;máxima 32,4 °C;Levante devagar. Beba água.
+5;04/11/2026;Antônia Ferreira Lima;CALOR;ATENCAO;máxima 32,4 °C;Guarde a insulina longe do calor.
+8;07/11/2026;Antônia Ferreira Lima;CALOR;ATENCAO;máxima 30,1 °C;Guarde a insulina longe do calor.
+9;07/11/2026;Lourdes Pereira Costa;UV;ATENCAO;UV 9,5;Seu remédio deixa a pele sensível. Protetor e sombra.
+10;10/11/2026;Lourdes Pereira Costa;UV;ATENCAO;UV 8,4;Seu remédio deixa a pele sensível. Protetor e sombra.
+11;11/11/2026;Lourdes Pereira Costa;UV;ATENCAO;UV 8,9;Seu remédio deixa a pele sensível. Protetor e sombra.
+12;13/11/2026;Lourdes Pereira Costa;UV;ATENCAO;UV 9,6;Seu remédio deixa a pele sensível. Protetor e sombra.
+13;14/11/2026;Lourdes Pereira Costa;UV;ATENCAO;UV 9,6;Seu remédio deixa a pele sensível. Protetor e sombra.
+14;15/11/2026;Lourdes Pereira Costa;UV;ATENCAO;UV 9,6;Seu remédio deixa a pele sensível. Protetor e sombra.
+15;16/11/2026;Lourdes Pereira Costa;UV;ATENCAO;UV 9,0;Seu remédio deixa a pele sensível. Protetor e sombra.

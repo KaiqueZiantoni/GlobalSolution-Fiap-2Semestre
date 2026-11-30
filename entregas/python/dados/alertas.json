@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "id_paciente": 1,
+    "data": "2026-11-04",
+    "id_regra": 1,
+    "evento": "CALOR",
+    "nivel": "CUIDADO",
+    "campo": "temp_max",
+    "valor": 32.4,
+    "mensagem": "Beba mais água hoje. Evite o sol das 10 às 16."
+  },
+  {
+    "id": 2,
+    "id_paciente": 1,
+    "data": "2026-11-04",
+    "id_regra": 2,
+    "evento": "CALOR",
+    "nivel": "CUIDADO",
+    "campo": "temp_max",
+    "valor": 32.4,
+    "mensagem": "Levante devagar. Beba água."
+  },
+  {
+    "id": 3,
+    "id_paciente": 2,
+    "data": "2026-11-04",
+    "id_regra": 2,
+    "evento": "CALOR",
+    "nivel": "CUIDADO",
+    "campo": "temp_max",
+    "valor": 32.4,
+    "mensagem": "Levante devagar. Beba água."
+  },
+  {
+    "id": 4,
+    "id_paciente": 3,
+    "data": "2026-11-04",
+    "id_regra": 1,
+    "evento": "CALOR",
+    "nivel": "CUIDADO",
+    "campo": "temp_max",
+    "valor": 32.4,
+    "mensagem": "Beba mais água hoje. Evite o sol das 10 às 16."
+  },
+  {
+    "id": 5,
+    "id_paciente": 3,
+    "data": "2026-11-04",
+    "id_regra": 6,
+    "evento": "CALOR",
+    "nivel": "ATENCAO",
+    "campo": "temp_max",
+    "valor": 32.4,
+    "mensagem": "Guarde a insulina longe do calor."
+  },
+  {
+    "id": 6,
+    "id_paciente": 5,
+    "data": "2026-11-04",
+    "id_regra": 2,
+    "evento": "CALOR",
+    "nivel": "CUIDADO",
+    "campo": "temp_max",
+    "valor": 32.4,
+    "mensagem": "Levante devagar. Beba água."
+  },
+  {
+    "id": 7,
+    "id_paciente": 6,
+    "data": "2026-11-04",
+    "id_regra": 2,
+    "evento": "CALOR",
+    "nivel": "CUIDADO",
+    "campo": "temp_max",
+    "valor": 32.4,
+    "mensagem": "Levante devagar. Beba água."
+  },
+  {
+    "id": 8,
+    "id_paciente": 3,
+    "data": "2026-11-07",
+    "id_regra": 6,
+    "evento": "CALOR",
+    "nivel": "ATENCAO",
+    "campo": "temp_max",
+    "valor": 30.1,
+    "mensagem": "Guarde a insulina longe do calor."
+  },
+  {
+    "id": 9,
+    "id_paciente": 5,
+    "data": "2026-11-07",
+    "id_regra": 9,
+    "evento": "UV",
+    "nivel": "ATENCAO",
+    "campo": "uv_max",
+    "valor": 9.5,
+    "mensagem": "Seu remédio deixa a pele sensível. Protetor e sombra."
+  },
+  {
+    "id": 10,
+    "id_paciente": 5,
+    "data": "2026-11-10",
+    "id_regra": 9,
+    "evento": "UV",
+    "nivel": "ATENCAO",
+    "campo": "uv_max",
+    "valor": 8.4,
+    "mensagem": "Seu remédio deixa a pele sensível. Protetor e sombra."
+  },
+  {
+    "id": 11,
+    "id_paciente": 5,
+    "data": "2026-11-11",
+    "id_regra": 9,
+    "evento": "UV",
+    "nivel": "ATENCAO",
+    "campo": "uv_max",
+    "valor": 8.9,
+    "mensagem": "Seu remédio deixa a pele sensível. Protetor e sombra."
+  },
+  {
+    "id": 12,
+    "id_paciente": 5,
+    "data": "2026-11-13",
+    "id_regra": 9,
+    "evento": "UV",
+    "nivel": "ATENCAO",
+    "campo": "uv_max",
+    "valor": 9.6,
+    "mensagem": "Seu remédio deixa a pele sensível. Protetor e sombra."
+  },
+  {
+    "id": 13,
+    "id_paciente": 5,
+    "data": "2026-11-14",
+    "id_regra": 9,
+    "evento": "UV",
+    "nivel": "ATENCAO",
+    "campo": "uv_max",
+    "valor": 9.6,
+    "mensagem": "Seu remédio deixa a pele sensível. Protetor e sombra."
+  },
+  {
+    "id": 14,
+    "id_paciente": 5,
+    "data": "2026-11-15",
+    "id_regra": 9,
+    "evento": "UV",
+    "nivel": "ATENCAO",
+    "campo": "uv_max",
+    "valor": 9.6,
+    "mensagem": "Seu remédio deixa a pele sensível. Protetor e sombra."
+  },
+  {
+    "id": 15,
+    "id_paciente": 5,
+    "data": "2026-11-16",
+    "id_regra": 9,
+    "evento": "UV",
+    "nivel": "ATENCAO",
+    "campo": "uv_max",
+    "valor": 9.0,
+    "mensagem": "Seu remédio deixa a pele sensível. Protetor e sombra."
+  }
+]

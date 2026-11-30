@@ -1,0 +1,256 @@
+[
+  {
+    "id": 1,
+    "id_paciente": 1,
+    "id_medicamento": 1,
+    "quantidade": "1 comprimido",
+    "periodos": [
+      "MANHA"
+    ],
+    "tipo_uso": "CONTINUO",
+    "origem": "RECEITADO",
+    "data_inicio": "2026-06-01",
+    "data_fim": null
+  },
+  {
+    "id": 2,
+    "id_paciente": 1,
+    "id_medicamento": 3,
+    "quantidade": "1 comprimido",
+    "periodos": [
+      "MANHA"
+    ],
+    "tipo_uso": "CONTINUO",
+    "origem": "RECEITADO",
+    "data_inicio": "2026-06-01",
+    "data_fim": null
+  },
+  {
+    "id": 3,
+    "id_paciente": 1,
+    "id_medicamento": 6,
+    "quantidade": "1 comprimido",
+    "periodos": [
+      "ALMOCO",
+      "NOITE"
+    ],
+    "tipo_uso": "CONTINUO",
+    "origem": "RECEITADO",
+    "data_inicio": "2026-06-01",
+    "data_fim": null
+  },
+  {
+    "id": 4,
+    "id_paciente": 1,
+    "id_medicamento": 13,
+    "quantidade": "1 comprimido",
+    "periodos": [
+      "ALMOCO",
+      "NOITE"
+    ],
+    "tipo_uso": "TEMPORARIO",
+    "origem": "POR_CONTA",
+    "data_inicio": "2026-11-08",
+    "data_fim": "2026-11-14"
+  },
+  {
+    "id": 5,
+    "id_paciente": 2,
+    "id_medicamento": 2,
+    "quantidade": "1 comprimido",
+    "periodos": [
+      "MANHA",
+      "NOITE"
+    ],
+    "tipo_uso": "CONTINUO",
+    "origem": "RECEITADO",
+    "data_inicio": "2026-06-01",
+    "data_fim": null
+  },
+  {
+    "id": 6,
+    "id_paciente": 2,
+    "id_medicamento": 14,
+    "quantidade": "1 comprimido",
+    "periodos": [
+      "NOITE"
+    ],
+    "tipo_uso": "CONTINUO",
+    "origem": "RECEITADO",
+    "data_inicio": "2026-06-01",
+    "data_fim": null
+  },
+  {
+    "id": 7,
+    "id_paciente": 3,
+    "id_medicamento": 8,
+    "quantidade": "10 unidades",
+    "periodos": [
+      "MANHA",
+      "NOITE"
+    ],
+    "tipo_uso": "CONTINUO",
+    "origem": "RECEITADO",
+    "data_inicio": "2026-06-01",
+    "data_fim": null
+  },
+  {
+    "id": 8,
+    "id_paciente": 3,
+    "id_medicamento": 4,
+    "quantidade": "1 comprimido",
+    "periodos": [
+      "MANHA"
+    ],
+    "tipo_uso": "CONTINUO",
+    "origem": "RECEITADO",
+    "data_inicio": "2026-06-01",
+    "data_fim": null
+  },
+  {
+    "id": 9,
+    "id_paciente": 3,
+    "id_medicamento": 5,
+    "quantidade": "1 comprimido",
+    "periodos": [
+      "MANHA"
+    ],
+    "tipo_uso": "CONTINUO",
+    "origem": "RECEITADO",
+    "data_inicio": "2026-06-01",
+    "data_fim": null
+  },
+  {
+    "id": 10,
+    "id_paciente": 3,
+    "id_medicamento": 10,
+    "quantidade": "1 comprimido",
+    "periodos": [
+      "NOITE"
+    ],
+    "tipo_uso": "CONTINUO",
+    "origem": "RECEITADO",
+    "data_inicio": "2026-06-01",
+    "data_fim": null
+  },
+  {
+    "id": 11,
+    "id_paciente": 4,
+    "id_medicamento": 9,
+    "quantidade": "1 inalação",
+    "periodos": [
+      "MANHA",
+      "NOITE"
+    ],
+    "tipo_uso": "CONTINUO",
+    "origem": "RECEITADO",
+    "data_inicio": "2026-06-01",
+    "data_fim": null
+  },
+  {
+    "id": 12,
+    "id_paciente": 4,
+    "id_medicamento": 11,
+    "quantidade": "1 comprimido",
+    "periodos": [
+      "NOITE"
+    ],
+    "tipo_uso": "TEMPORARIO",
+    "origem": "POR_CONTA",
+    "data_inicio": "2026-11-12",
+    "data_fim": "2026-11-16"
+  },
+  {
+    "id": 13,
+    "id_paciente": 5,
+    "id_medicamento": 1,
+    "quantidade": "1 comprimido",
+    "periodos": [
+      "MANHA"
+    ],
+    "tipo_uso": "CONTINUO",
+    "origem": "RECEITADO",
+    "data_inicio": "2026-06-01",
+    "data_fim": null
+  },
+  {
+    "id": 14,
+    "id_paciente": 5,
+    "id_medicamento": 16,
+    "quantidade": "1 comprimido",
+    "periodos": [
+      "MANHA"
+    ],
+    "tipo_uso": "CONTINUO",
+    "origem": "RECEITADO",
+    "data_inicio": "2026-06-01",
+    "data_fim": null
+  },
+  {
+    "id": 15,
+    "id_paciente": 5,
+    "id_medicamento": 12,
+    "quantidade": "1 comprimido",
+    "periodos": [
+      "MANHA",
+      "NOITE"
+    ],
+    "tipo_uso": "TEMPORARIO",
+    "origem": "RECEITADO",
+    "data_inicio": "2026-11-05",
+    "data_fim": "2026-11-25"
+  },
+  {
+    "id": 16,
+    "id_paciente": 6,
+    "id_medicamento": 1,
+    "quantidade": "1 comprimido",
+    "periodos": [
+      "MANHA"
+    ],
+    "tipo_uso": "CONTINUO",
+    "origem": "RECEITADO",
+    "data_inicio": "2026-06-01",
+    "data_fim": null
+  },
+  {
+    "id": 17,
+    "id_paciente": 6,
+    "id_medicamento": 7,
+    "quantidade": "1 comprimido",
+    "periodos": [
+      "MANHA"
+    ],
+    "tipo_uso": "CONTINUO",
+    "origem": "RECEITADO",
+    "data_inicio": "2026-06-01",
+    "data_fim": null
+  },
+  {
+    "id": 18,
+    "id_paciente": 6,
+    "id_medicamento": 6,
+    "quantidade": "1 comprimido",
+    "periodos": [
+      "ALMOCO",
+      "NOITE"
+    ],
+    "tipo_uso": "CONTINUO",
+    "origem": "RECEITADO",
+    "data_inicio": "2026-06-01",
+    "data_fim": null
+  },
+  {
+    "id": 19,
+    "id_paciente": 6,
+    "id_medicamento": 15,
+    "quantidade": "1 cápsula",
+    "periodos": [
+      "MANHA"
+    ],
+    "tipo_uso": "CONTINUO",
+    "origem": "POR_CONTA",
+    "data_inicio": "2026-03-01",
+    "data_fim": null
+  }
+]

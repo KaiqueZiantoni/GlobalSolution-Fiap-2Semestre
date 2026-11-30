@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "nome": "Ana Souza",
+    "parentesco": "filha",
+    "telefone": "(11) 90000-0001"
+  },
+  {
+    "id": 2,
+    "nome": "Pedro Oliveira",
+    "parentesco": "filho",
+    "telefone": "(11) 90000-0002"
+  },
+  {
+    "id": 3,
+    "nome": "Lucas Lima",
+    "parentesco": "neto",
+    "telefone": "(11) 90000-0003"
+  },
+  {
+    "id": 4,
+    "nome": "Roberto Costa",
+    "parentesco": "marido",
+    "telefone": "(11) 90000-0004"
+  },
+  {
+    "id": 5,
+    "nome": "Cláudia Rodrigues",
+    "parentesco": "filha",
+    "telefone": "(11) 90000-0005"
+  }
+]

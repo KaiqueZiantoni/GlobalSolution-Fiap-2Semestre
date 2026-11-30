@@ -1,0 +1,55 @@
+==============================================================================
+RELATÓRIO PARA O MÉDICO · Tomei, Doutor
+==============================================================================
+Paciente:   Maria Aparecida Souza, 78 anos
+Condições:  hipertensão, diabetes
+Cuidador:   Ana Souza (filha)
+Período:    03/11/2026 a 16/11/2026 (14 dias)
+Gerado em:  17/11/2026 22:09
+
+REMÉDIOS DE USO CONTÍNUO
+  - Losartana 50 mg · 1 comprimido · manhã 08:00
+  - Hidroclorotiazida 25 mg · 1 comprimido · manhã 08:00
+  - Metformina 850 mg · 1 comprimido · almoço 12:00, noite 20:00
+
+ADESÃO NO PERÍODO
+  61 de 70 doses registradas: 87,1%
+  Sem registro: 5 · Não tomou (informado): 4 · Confirmadas pelo cuidador: 6
+
+O QUE FUGIU DO NORMAL (em ordem de data)
+  04/11        Alerta de clima, cuidado: máxima 32,4 °C. Mensagem enviada:
+               "Beba mais água hoje. Evite o sol das 10 às 16."
+  04/11        Alerta de clima, cuidado: máxima 32,4 °C. Mensagem enviada:
+               "Levante devagar. Beba água."
+  05/11 20:00  Não tomou, informado pelo paciente: Metformina 850 mg (noite).
+  06/11 08:00  Dose confirmada pelo cuidador às 08:14: Losartana 50 mg
+               (manhã).
+  06/11 08:00  Dose confirmada pelo cuidador às 08:21: Hidroclorotiazida 25 mg
+               (manhã).
+  07/11 08:00  Dose confirmada pelo cuidador às 08:34: Hidroclorotiazida 25 mg
+               (manhã).
+  07/11 08:00  Dose sem registro: Losartana 50 mg (manhã). O cuidador foi
+               avisado.
+  08/11        Remédio novo comprado por conta: Ibuprofeno 400 mg (até
+               14/11/2026).
+  08/11 12:00  Não tomou, informado pelo cuidador: Metformina 850 mg (almoço).
+  09/11 12:00  Dose sem registro: Ibuprofeno 400 mg (almoço). O cuidador foi
+               avisado.
+  10/11 20:00  Dose sem registro: Ibuprofeno 400 mg (noite). O cuidador foi
+               avisado.
+  12/11 08:00  Não tomou, informado pelo paciente: Losartana 50 mg (manhã).
+  12/11 12:00  Dose confirmada pelo cuidador às 12:34: Metformina 850 mg
+               (almoço).
+  12/11 20:00  Dose sem registro: Metformina 850 mg (noite). O cuidador foi
+               avisado.
+  13/11 20:00  Dose confirmada pelo cuidador às 20:21: Metformina 850 mg
+               (noite).
+  14/11 12:00  Dose confirmada pelo cuidador às 12:31: Ibuprofeno 400 mg
+               (almoço).
+  15/11 12:00  Não tomou, informado pelo cuidador: Metformina 850 mg (almoço).
+  16/11 20:00  Dose sem registro: Metformina 850 mg (noite). O cuidador foi
+               avisado.
+
+------------------------------------------------------------------------------
+Este relatório mostra apenas o que foi registrado no app. Ele não sugere dose,
+troca ou suspensão de remédio: qualquer mudança é decisão do médico.

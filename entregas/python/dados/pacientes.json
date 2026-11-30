@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "nome": "Maria Aparecida Souza",
+    "idade": 78,
+    "sexo": "F",
+    "condicoes": [
+      "HIPERTENSAO",
+      "DIABETES"
+    ],
+    "id_cuidador": 1
+  },
+  {
+    "id": 2,
+    "nome": "José Carlos Oliveira",
+    "idade": 72,
+    "sexo": "M",
+    "condicoes": [
+      "HIPERTENSAO"
+    ],
+    "id_cuidador": 2
+  },
+  {
+    "id": 3,
+    "nome": "Antônia Ferreira Lima",
+    "idade": 84,
+    "sexo": "F",
+    "condicoes": [
+      "DIABETES",
+      "HIPERTENSAO"
+    ],
+    "id_cuidador": 3
+  },
+  {
+    "id": 4,
+    "nome": "Benedito Santos",
+    "idade": 67,
+    "sexo": "M",
+    "condicoes": [
+      "ASMA"
+    ],
+    "id_cuidador": null
+  },
+  {
+    "id": 5,
+    "nome": "Lourdes Pereira Costa",
+    "idade": 59,
+    "sexo": "F",
+    "condicoes": [
+      "HIPERTENSAO"
+    ],
+    "id_cuidador": 4
+  },
+  {
+    "id": 6,
+    "nome": "Sebastião Rodrigues",
+    "idade": 81,
+    "sexo": "M",
+    "condicoes": [
+      "HIPERTENSAO",
+      "DIABETES"
+    ],
+    "id_cuidador": 5
+  }
+]

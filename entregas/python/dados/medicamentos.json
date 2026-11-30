@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "nome": "Losartana 50 mg",
+    "grupos": [
+      "ANTI_HIPERTENSIVO",
+      "IECA_BRA"
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "Enalapril 10 mg",
+    "grupos": [
+      "ANTI_HIPERTENSIVO",
+      "IECA_BRA"
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "Hidroclorotiazida 25 mg",
+    "grupos": [
+      "ANTI_HIPERTENSIVO",
+      "DIURETICO"
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Anlodipino 5 mg",
+    "grupos": [
+      "ANTI_HIPERTENSIVO"
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "Furosemida 40 mg",
+    "grupos": [
+      "ANTI_HIPERTENSIVO",
+      "DIURETICO"
+    ]
+  },
+  {
+    "id": 6,
+    "nome": "Metformina 850 mg",
+    "grupos": [
+      "METFORMINA_SGLT2"
+    ]
+  },
+  {
+    "id": 7,
+    "nome": "Empagliflozina 10 mg",
+    "grupos": [
+      "METFORMINA_SGLT2"
+    ]
+  },
+  {
+    "id": 8,
+    "nome": "Insulina NPH",
+    "grupos": [
+      "INSULINA"
+    ]
+  },
+  {
+    "id": 9,
+    "nome": "Formoterol + budesonida (bombinha)",
+    "grupos": [
+      "BRONCODILATADOR"
+    ]
+  },
+  {
+    "id": 10,
+    "nome": "Amitriptilina 25 mg",
+    "grupos": [
+      "ANTICOLINERGICO"
+    ]
+  },
+  {
+    "id": 11,
+    "nome": "Dexclorfeniramina 2 mg",
+    "grupos": [
+      "ANTI_HISTAMINICO_1G"
+    ]
+  },
+  {
+    "id": 12,
+    "nome": "Doxiciclina 100 mg",
+    "grupos": [
+      "FOTOSSENSIBILIZANTE"
+    ]
+  },
+  {
+    "id": 13,
+    "nome": "Ibuprofeno 400 mg",
+    "grupos": [
+      "ANTI_INFLAMATORIO"
+    ]
+  },
+  {
+    "id": 14,
+    "nome": "Sinvastatina 20 mg",
+    "grupos": []
+  },
+  {
+    "id": 15,
+    "nome": "Omeprazol 20 mg",
+    "grupos": []
+  },
+  {
+    "id": 16,
+    "nome": "Levotiroxina 50 mcg",
+    "grupos": []
+  }
+]
