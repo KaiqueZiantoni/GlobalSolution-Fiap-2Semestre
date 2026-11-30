@@ -1,0 +1,19 @@
+{
+  "idade": 82,
+  "tem_hipertensao": 1,
+  "tem_diabetes": 0,
+  "tem_asma": 0,
+  "qtd_medicamentos": 5,
+  "doses_por_dia": 5,
+  "pct_por_conta": 0.0,
+  "tem_cuidador": 1,
+  "semanas_de_uso": 16,
+  "temp_max": 31.2,
+  "temp_min": 13.6,
+  "umidade_min": 17,
+  "uv_max": 6.85,
+  "qtd_alertas_clima": 0,
+  "adesao_anterior": 1.0,
+  "sem_registro_anterior": 0,
+  "sexo": "F"
+}

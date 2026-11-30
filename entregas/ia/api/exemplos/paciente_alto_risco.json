@@ -1,0 +1,19 @@
+{
+  "idade": 55,
+  "tem_hipertensao": 0,
+  "tem_diabetes": 1,
+  "tem_asma": 0,
+  "qtd_medicamentos": 3,
+  "doses_por_dia": 5,
+  "pct_por_conta": 0.0,
+  "tem_cuidador": 0,
+  "semanas_de_uso": 22,
+  "temp_max": 27.5,
+  "temp_min": 14.2,
+  "umidade_min": 50,
+  "uv_max": 7.15,
+  "qtd_alertas_clima": 0,
+  "adesao_anterior": 0.6857,
+  "sem_registro_anterior": 11,
+  "sexo": "M"
+}

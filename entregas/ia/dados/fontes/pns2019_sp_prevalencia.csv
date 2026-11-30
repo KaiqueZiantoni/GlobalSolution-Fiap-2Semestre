@@ -1,0 +1,16 @@
+doenca,tabela_sidra,faixa_idade,prevalencia_pct
+hipertensao,4419,18 a 29,1.0
+hipertensao,4419,30 a 59,18.2
+hipertensao,4419,60 a 64,43.6
+hipertensao,4419,65 a 74,52.8
+hipertensao,4419,75+,56.9
+diabetes,4488,18 a 29,0.2
+diabetes,4488,30 a 59,5.3
+diabetes,4488,60 a 64,13.3
+diabetes,4488,65 a 74,20.5
+diabetes,4488,75+,25.4
+asma,4577,18 a 29,9.6
+asma,4577,30 a 59,6.7
+asma,4577,60 a 64,3.6
+asma,4577,65 a 74,6.2
+asma,4577,75+,5.8

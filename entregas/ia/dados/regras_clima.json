@@ -1,0 +1,12 @@
+[
+  {"id": 1, "evento": "CALOR", "campo": "temp_max", "operador": ">=", "limiar": 32, "grupos": ["DIURETICO"], "descricao_grupo": "Diuréticos", "nivel": "CUIDADO", "mensagem": "Beba mais água hoje. Evite o sol das 10 às 16."},
+  {"id": 2, "evento": "CALOR", "campo": "temp_max", "operador": ">=", "limiar": 32, "grupos": ["IECA_BRA"], "descricao_grupo": "IECA / BRA (losartana, enalapril)", "nivel": "CUIDADO", "mensagem": "Levante devagar. Beba água."},
+  {"id": 3, "evento": "CALOR", "campo": "temp_max", "operador": ">=", "limiar": 35, "grupos": ["METFORMINA_SGLT2"], "descricao_grupo": "Metformina, inibidores SGLT2", "nivel": "URGENTE", "mensagem": "Muito calor para quem toma seu remédio. Água e sombra."},
+  {"id": 4, "evento": "CALOR", "campo": "temp_max", "operador": ">=", "limiar": 33, "grupos": ["ANTICOLINERGICO"], "descricao_grupo": "Antipsicóticos, tricíclicos, anticolinérgicos", "nivel": "URGENTE", "mensagem": "Seu remédio dificulta suar. Fique em lugar fresco."},
+  {"id": 5, "evento": "CALOR", "campo": "temp_max", "operador": ">=", "limiar": 32, "grupos": ["ANTI_HISTAMINICO_1G"], "descricao_grupo": "Anti-histamínicos de 1ª geração", "nivel": "ATENCAO", "mensagem": "Evite calor forte hoje."},
+  {"id": 6, "evento": "CALOR", "campo": "temp_max", "operador": ">=", "limiar": 30, "grupos": ["INSULINA"], "descricao_grupo": "Insulina (armazenamento)", "nivel": "ATENCAO", "mensagem": "Guarde a insulina longe do calor."},
+  {"id": 7, "evento": "FRIO", "campo": "temp_min", "operador": "<=", "limiar": 12, "grupos": ["ANTI_HIPERTENSIVO"], "descricao_grupo": "Anti-hipertensivos", "nivel": "ATENCAO", "mensagem": "Frio pode subir a pressão. Meça esta semana."},
+  {"id": 8, "evento": "AR_SECO", "campo": "umidade_min", "operador": "<", "limiar": 30, "grupos": ["BRONCODILATADOR"], "descricao_grupo": "Broncodilatadores", "nivel": "ATENCAO", "mensagem": "Ar seco. Beba água e tenha a bombinha perto."},
+  {"id": 9, "evento": "UV", "campo": "uv_max", "operador": ">=", "limiar": 8, "grupos": ["FOTOSSENSIBILIZANTE"], "descricao_grupo": "Fotossensibilizantes", "nivel": "ATENCAO", "mensagem": "Seu remédio deixa a pele sensível. Protetor e sombra."},
+  {"id": 10, "evento": "CALOR", "campo": "temp_max", "operador": ">=", "limiar": 32, "grupos": ["ANTI_INFLAMATORIO", "DIURETICO"], "descricao_grupo": "Anti-inflamatório por conta + diurético", "nivel": "CUIDADO", "mensagem": "Essa combinação pede cuidado no calor. Pergunte ao farmacêutico."}
+]
