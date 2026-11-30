@@ -6,6 +6,19 @@ API RESTful do **Tomei, Doutor**, entrega da disciplina **Domain Driven Design U
 
 O Tomei, Doutor é um app para pessoas idosas e pacientes crônicos que leem pouco. Ele lembra a dose na hora, com um botão "Tomei"; avisa o cuidador quando a dose fica sem registro; e gera um relatório para o médico. Esta API guarda os pacientes, o catálogo de medicamentos, a rotina de cada paciente (posologias) e o registro de cada dose.
 
+## Projeto completo
+
+O Tomei, Doutor foi o projeto do grupo em todas as disciplinas da Global Solution. Este repositório reúne tudo:
+
+| Disciplina | Onde está |
+|---|---|
+| Domain Driven Design Using Java | este repositório (API REST, na raiz) |
+| Front-End Design Engineering | [front-gs2-fiap](https://github.com/KaiqueZiantoni/front-gs2-fiap) · site em https://front-gs2-fiap.vercel.app |
+| Building Relational Database | [`entregas/banco-de-dados`](entregas/banco-de-dados) |
+| Software Engineering and Business Model | [`entregas/engenharia-de-software`](entregas/engenharia-de-software) |
+| Computational Thinking Using Python | [`entregas/python`](entregas/python) |
+| Artificial Intelligence & Chatbot | [`entregas/ia`](entregas/ia) |
+
 ## Integrantes
 
 | RM | Nome completo | Turma |
